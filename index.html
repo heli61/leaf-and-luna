@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaf & Luna | Home</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <a href="/" class="logo">Leaf & Luna.</a>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/shop">Shop</a>
+        <a href="/about">About</a>
+        <a href="/journal">Journal</a>
+        <a href="/contact">Contact</a>
+    </div>
+
+    <a href="/cart" class="cart-btn">Cart 🛒</a>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+    <div class="hero-content">
+        <p class="small-heading">BRING NATURE HOME</p>
+
+        <h1>Make Your Space<br>
+        Feel More Alive.</h1>
+
+        <p class="hero-description">
+            Discover beautiful plants that bring freshness,
+            peace and natural beauty into your home.
+        </p>
+
+        <a href="/shop" class="main-btn">Explore Collection →</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://i.pinimg.com/1200x/81/1b/c0/811bc07d20e31cd68e7ad227fe21698d.jpg"
+        alt="Beautiful indoor plants">
+    </div>
+
+</section>
+
+<!-- CATEGORY SECTION -->
+<section class="categories-section">
+
+    <div class="section-heading">
+        <p>EXPLORE OUR WORLD</p>
+        <h2>Shop by Category</h2>
+    </div>
+
+    <div class="category-grid">
+
+        <a href="/shop" class="category-card">
+            <img src="https://i.pinimg.com/736x/6d/71/9d/6d719d33fce173f0545cb865403110c1.jpg">
+            <h3>Indoor Plants</h3>
+        </a>
+
+        <a href="/shop" class="category-card">
+            <img src="https://i.pinimg.com/236x/a6/aa/bb/a6aabbb304bafd00fcc915a72a820ea7.jpg">
+            <h3>Outdoor Plants</h3>
+        </a>
+
+        <a href="/shop" class="category-card">
+            <img src="https://i.pinimg.com/1200x/c7/37/f7/c737f761177fa532954c7acbc2bc81b0.jpg">
+            <h3>Succulents</h3>
+        </a>
+
+        <a href="/shop" class="category-card">
+            <img src="https://i.pinimg.com/736x/22/27/48/2227480374776686be89150b6c52a991.jpg">
+            <h3>Accessories</h3>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- BEST SELLERS -->
+<section class="bestsellers">
+
+    <div class="section-heading">
+        <p>OUR CUSTOMER FAVOURITES</p>
+        <h2>Best Selling Plants</h2>
+        <span>Bring home a little greenery.</span>
+    </div>
+
+    <div class="best-grid">
+
+        <div class="best-card">
+            <img src="https://i.pinimg.com/236x/25/f9/f9/25f9f973d203d1d7528f863e1c08c723.jpg" alt="Snake Plant">
+            <h3>Snake Plant</h3>
+            <p>₹299</p>
+            <a href="/product">View Product →</a>
+        </div>
+
+        <div class="best-card">
+            <img src="https://i.pinimg.com/736x/03/fb/60/03fb6098e1a5c02556e343afdf5f5d72.jpg" alt="Peace Lily">
+            <h3>Peace Lily</h3>
+            <p>₹399</p>
+            <a href="/product">View Product →</a>
+        </div>
+
+        <div class="best-card">
+            <img src="https://i.pinimg.com/1200x/74/44/36/74443621643c95714bc257b79780884e.jpg" alt="Money Plant">
+            <h3>Money Plant</h3>
+            <p>₹499</p>
+            <a href="/product">View Product →</a>
+        </div>
+
+        <div class="best-card">
+            <img src="https://i.pinimg.com/736x/9e/ce/4d/9ece4deee9181861330529e9f3c5a6bd.jpg" alt="Monstera">
+            <h3>Monstera</h3>
+            <p>₹699</p>
+            <a href="/product">View Product →</a>
+        </div>
+
+    </div>
+
+    <div class="center-btn">
+        <a href="/shop" class="main-btn">View All Plants →</a>
+    </div>
+
+</section>
+
+<!-- OFFER BANNER -->
+<section class="offer-banner">
+
+    <div>
+        <p>GROW SOMETHING BEAUTIFUL</p>
+        <h2>A Little Green<br>Goes a Long Way.</h2>
+        <a href="/shop" class="light-btn">Shop Now →</a>
+    </div>
+
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-section">
+
+    <div class="section-heading">
+        <p>THE LEAF & LUNA PROMISE</p>
+        <h2>Why Choose Us?</h2>
+    </div>
+
+    <div class="why-grid">
+
+        <div class="why-card">
+            <span>🌿</span>
+            <h3>Healthy Plants</h3>
+            <p>Carefully selected plants for your space.</p>
+        </div>
+
+        <div class="why-card">
+            <span>📦</span>
+            <h3>Safe Delivery</h3>
+            <p>We pack your plants with care.</p>
+        </div>
+
+        <div class="why-card">
+            <span>💚</span>
+            <h3>Easy Plant Care</h3>
+            <p>Find plants that fit your lifestyle.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div>
+        <h2>Leaf & Luna.</h2>
+        <p>Bringing nature closer to your home.</p>
+    </div>
+
+    <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/shop">Shop</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+        <a href="/faq">FAQ</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 Leaf & Luna. All rights reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>
