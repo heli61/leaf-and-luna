@@ -1,0 +1,285 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #faf9f5;
+    color: #294b35;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #294b35;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a,
+.cart-btn {
+    text-decoration: none;
+    color: #344b39;
+    font-size: 14px;
+}
+
+.cart-btn {
+    border: 1px solid #294b35;
+    padding: 10px 18px;
+    border-radius: 25px;
+}
+
+/* HERO */
+.journal-hero {
+    background: #e9eee3;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.journal-hero p,
+.section-heading p {
+    color: #849779;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.journal-hero h1 {
+    font-size: 48px;
+    margin-bottom: 18px;
+}
+
+.journal-hero span {
+    color: #778278;
+    font-size: 15px;
+}
+
+/* FEATURED ARTICLE */
+.featured-article {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 7%;
+}
+
+.featured-image {
+    width: 50%;
+}
+
+.featured-image img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.featured-content {
+    width: 50%;
+}
+
+.article-tag {
+    color: #849779;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.featured-content h2 {
+    font-size: 35px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.featured-content > p:not(.article-tag) {
+    color: #778278;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.read-btn {
+    display: inline-block;
+    background: #35583e;
+    color: white;
+    padding: 14px 22px;
+    text-decoration: none;
+}
+
+/* ARTICLES */
+.articles-section {
+    padding: 80px 7%;
+    background: #f0f1e9;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+}
+
+.article-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.article-card {
+    background: #faf9f5;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.article-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.article-content {
+    padding: 22px;
+}
+
+.article-content > p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #849779;
+    margin-bottom: 12px;
+}
+
+.article-content h3 {
+    font-size: 19px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.article-content span {
+    display: block;
+    color: #778278;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.article-content a {
+    text-decoration: none;
+    color: #35583e;
+    font-size: 14px;
+}
+
+/* TIPS */
+.tips-section {
+    padding: 80px 7%;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.tip-card {
+    text-align: center;
+    padding: 35px 20px;
+    background: #eef0e8;
+    border-radius: 5px;
+}
+
+.tip-card span {
+    font-size: 32px;
+}
+
+.tip-card h3 {
+    margin: 15px 0 10px;
+}
+
+.tip-card p {
+    color: #778278;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+.footer {
+    background: #263e2e;
+    color: white;
+    text-align: center;
+    padding: 45px 7% 25px;
+}
+
+.footer h2 {
+    margin-bottom: 12px;
+}
+
+.footer p {
+    color: #d0d9cf;
+    font-size: 14px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.copyright {
+    border-top: 1px solid #607565;
+    padding-top: 20px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .featured-article {
+        flex-direction: column;
+    }
+
+    .featured-image,
+    .featured-content {
+        width: 100%;
+    }
+
+    .article-grid,
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .journal-hero h1 {
+        font-size: 35px;
+    }
+}

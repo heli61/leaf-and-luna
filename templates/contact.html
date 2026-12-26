@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Leaf & Luna</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='contact.css') }}">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <a href="/" class="logo">Leaf & Luna.</a>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/shop">Shop</a>
+        <a href="/about">About</a>
+        <a href="/journal">Journal</a>
+        <a href="/contact">Contact</a>
+    </div>
+
+    <a href="/cart" class="cart-btn">Cart 🛒</a>
+</nav>
+
+<!-- HERO -->
+<section class="contact-hero">
+    <p>WE ARE HERE TO HELP</p>
+    <h1>Let's Talk Plants.</h1>
+    <span>Have a question? We'd love to hear from you.</span>
+</section>
+
+<!-- CONTACT CONTENT -->
+<section class="contact-container">
+
+    <div class="contact-info">
+
+        <p class="small-heading">GET IN TOUCH</p>
+
+        <h2>We'd Love to<br>Hear From You.</h2>
+
+        <p class="info-description">
+            Whether you have a question about our plants,
+            your order or plant care, send us a message.
+        </p>
+
+        <div class="info-item">
+            <span>📧</span>
+            <div>
+                <h3>Email</h3>
+                <p>hello@leafandluna.com</p>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <span>📍</span>
+            <div>
+                <h3>Location</h3>
+                <p>India</p>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <span>🕒</span>
+            <div>
+                <h3>Working Hours</h3>
+                <p>Monday - Saturday</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- CONTACT FORM -->
+    <div class="contact-form">
+
+        <h2>Send Us a Message</h2>
+
+        <form action="#" method="POST">
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name"
+            placeholder="Enter your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+            placeholder="Enter your email" required>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject"
+            placeholder="Enter subject" required>
+
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message"
+            rows="5" placeholder="Write your message..."
+            required></textarea>
+
+            <button type="submit">Send Message →</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- FAQ BANNER -->
+<section class="help-banner">
+    <h2>Need Quick Answers?</h2>
+    <p>Visit our FAQ page to find answers to common questions.</p>
+    <a href="/faq">Visit FAQs →</a>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <h2>Leaf & Luna.</h2>
+    <p>Bringing nature closer to your home.</p>
+
+    <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/shop">Shop</a>
+        <a href="/about">About</a>
+        <a href="/journal">Journal</a>
+        <a href="/faq">FAQ</a>
+    </div>
+
+    <p class="copyright">© 2026 Leaf & Luna. All rights reserved.</p>
+
+</footer>
+
+</body>
+</html>

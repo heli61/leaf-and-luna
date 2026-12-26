@@ -1,0 +1,226 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body,html{
+    height: 100%;
+    width: 100;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#navbar{
+    height: 10%;
+    width: 100%;
+    background-color: white;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 5;
+}
+#nav-logo{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 8px;
+}
+#navbar h3{
+    margin: 5px;
+    margin-right: 100px;
+}
+#navbar img{
+    height: 50px;
+    width: 50px;
+    margin-left: 0px;
+}
+#nav-par{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+#nav-par a{
+    text-decoration: none;
+    color: inherit;
+}
+#nav-par p{
+    margin: 20px;
+}
+#nav-par p:hover{
+    background-color: whitesmoke;
+}
+.icons{
+    height: auto;
+    margin: 20px;
+    padding: 5px;
+    border-radius: 20px;
+
+}
+.icons:hover{
+    background-color: lightblue;
+}
+#nav-icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 40px;
+}
+#fakeheader{
+    height: 10%;
+    width: 100%;
+    background-color: white;
+}
+#shop-banner{
+    width: 97%;
+    height: 285px;
+    margin: 15px auto;
+    background-color: #dce3d0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 12px;
+    overflow: hidden;
+}
+#banner-text{
+    width: 50%;
+    padding: 40px 50px;
+}
+
+#banner-text p{
+    font-size: 17px;
+    color: #263d29;
+}
+#banner-text h1{
+    font-size: 38px;
+    color: #17351e;
+    margin-bottom: 15px;
+}
+#banner-text button{
+    margin-top: 15px;
+    padding: 13px 25px;
+    background-color: #25482c;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor:pointer;
+}
+#banner-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#shop-filter{
+    width: 90%;
+    margin: 35px auto;
+}
+#search-box{
+    width: 100%;
+    max-width: 500px;
+    height: 45px;
+    margin: 0 auto 25px;
+    background-color: 1px solid #ddd;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    padding: 0 18px;
+    gap: 10px;
+}
+#search-box i{
+    font-size: 20px;
+    color: #526b50;
+}
+#search-box input{
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+#categories{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+#categories button{
+    padding: 11px 25px;
+    border: 1px solide #d5d9cd;
+    border-radius: 25px;
+    background-color: white;
+    color: #333;
+    cursor: pointer;
+    font-size: 14px;
+}
+#categories button:hover,
+#categories button.active{
+    background-color: #294b30;
+    color: white;
+}
+#products{
+    width: 90%;
+    margin: 50px auto;
+}
+#product-heading{
+    text-align: center;
+    margin-bottom: 30px;
+}
+#product-heading p{
+    color: #61775a;
+    margin-bottom: 8px;
+}
+#product-heading h2{
+    font-size: 30px;
+    color: #25452b;
+}
+.plant-grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+}
+.plant-card{
+    border-color: #fffefa;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0,07);
+    transition: 0.3s;
+}
+.plant:hover{
+    transform: translateY(-5px);
+}
+.plant-card img{
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.plant-card h3{
+    font-size: 17px;
+    margin-top: 12px;
+    color: #263d29;
+}
+.plant-card p{
+    margin: 8px 0;
+    font-weight: bold;
+}
+.plant-card button{
+    width: 100%;
+    height: 25px;
+    background-color: #294b30;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.plant-card button:hover{
+    background-color: #456d49;
+}
+@media (max-width: 768px){
+    .plant-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media (max-width: 480px){
+    .plant-grid{
+        grid-template-columns: 1fr;
+    }
+}

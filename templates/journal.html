@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Plant Journal | Leaf & Luna</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='journal.css') }}">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <a href="/" class="logo">Leaf & Luna.</a>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/shop">Shop</a>
+        <a href="/about">About</a>
+        <a href="/journal">Journal</a>
+        <a href="/contact">Contact</a>
+    </div>
+
+    <a href="/cart" class="cart-btn">Cart 🛒</a>
+</nav>
+
+<!-- HERO -->
+<section class="journal-hero">
+    <p>GROW YOUR KNOWLEDGE</p>
+    <h1>The Plant Journal</h1>
+    <span>Tips, ideas and inspiration for every plant lover.</span>
+</section>
+
+<!-- FEATURED ARTICLE -->
+<section class="featured-article">
+
+    <div class="featured-image">
+        <img src="https://i.pinimg.com/736x/e7/71/c2/e771c2457882dad58f558ba49cf4f284.jpg"
+        alt="Indoor plants">
+    </div>
+
+    <div class="featured-content">
+        <p class="article-tag">PLANT CARE</p>
+
+        <h2>How to Take Care of Your Indoor Plants</h2>
+
+        <p>
+            Learn simple ways to keep your indoor plants healthy,
+            fresh and beautiful throughout the year.
+        </p>
+
+        <a href="#articles" class="read-btn">Read Articles →</a>
+    </div>
+
+</section>
+
+<!-- ARTICLES -->
+<section class="articles-section" id="articles">
+
+    <div class="section-heading">
+        <p>EXPLORE OUR ARTICLES</p>
+        <h2>Latest From Our Journal</h2>
+    </div>
+
+    <div class="article-grid">
+
+        <div class="article-card">
+            <img src="https://i.pinimg.com/736x/b0/b1/13/b0b11321ad45883ef4ccb329181090fe.jpg"
+            alt="Plant watering">
+
+            <div class="article-content">
+                <p>PLANT CARE</p>
+                <h3>How Often Should You Water Your Plants?</h3>
+                <span>Learn simple watering tips for healthy plants.</span>
+                <a href="#care-tips">Read More →</a>
+            </div>
+        </div>
+
+        <div class="article-card">
+            <img src="https://i.pinimg.com/736x/2b/af/f4/2baff4de4e202695c013ce6d0b946a40.jpg"
+            alt="Plant decoration">
+
+            <div class="article-content">
+                <p>HOME DECOR</p>
+                <h3>5 Ways to Decorate Your Home with Plants</h3>
+                <span>Make your home feel fresh and natural.</span>
+                <a href="#care-tips">Read More →</a>
+            </div>
+        </div>
+
+        <div class="article-card">
+            <img src="https://i.pinimg.com/736x/dc/ab/de/dcabde47ea88a393107a7633540d9cec.jpg"
+            alt="Indoor plant collection">
+
+            <div class="article-content">
+                <p>BEGINNER GUIDE</p>
+                <h3>Best Plants for Beginners</h3>
+                <span>Start your plant journey with easy-care plants.</span>
+                <a href="#care-tips">Read More →</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- QUICK TIPS -->
+<section class="tips-section" id="care-tips">
+
+    <div class="section-heading">
+        <p>SMALL TIPS, BIG DIFFERENCE</p>
+        <h2>Plant Care Basics</h2>
+    </div>
+
+    <div class="tips-grid">
+
+        <div class="tip-card">
+            <span>💧</span>
+            <h3>Water Carefully</h3>
+            <p>Check the soil before watering your plants.</p>
+        </div>
+
+        <div class="tip-card">
+            <span>☀️</span>
+            <h3>Give Enough Light</h3>
+            <p>Understand the sunlight needs of each plant.</p>
+        </div>
+
+        <div class="tip-card">
+            <span>🌱</span>
+            <h3>Check Your Plants</h3>
+            <p>Look at the leaves and soil regularly.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <h2>Leaf & Luna.</h2>
+    <p>Bringing nature closer to your home.</p>
+
+    <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/shop">Shop</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+    </div>
+
+    <p class="copyright">© 2026 Leaf & Luna. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
